@@ -1,0 +1,5 @@
+{
+  "name": "Recipe Finder AI",
+  "description": "An AI-powered chat assistant that suggests recipes based on ingredients you have at home. Upload a photo of your fridge or pantry, and get instant recipe ideas, along with a checkout list for any missing items.",
+  "requestFramePermissions": []
+}
